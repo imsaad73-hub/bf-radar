@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it together with the article."
+type: software
+title: "BF-RADAR: certified evidence fusion for multi-domain SD-WAN (simulation code and results)"
+version: 1.0.0
+license: MIT
+authors:
+  - {family-names: Al-Rousan, given-names: Thamer, affiliation: "Isra University, Amman, Jordan"}
+  - {family-names: Almourish, given-names: Mohammed Hashem, affiliation: "Isra University, Amman, Jordan"}
+  - {family-names: Alhejoj, given-names: Ali N., affiliation: "Isra University, Amman, Jordan"}
+  - {family-names: Darwish, given-names: Ibrahim M., affiliation: "Isra University, Amman, Jordan"}
+  - {family-names: Mamdouh, given-names: Loay, affiliation: "Hurghada University, Hurghada, Egypt"}
+keywords: [SD-WAN, federated learning, blockchain, DDoS mitigation, change detection, Byzantine fault tolerance]

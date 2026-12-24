@@ -1,0 +1,16 @@
+{
+  "title": "BF-RADAR: certified evidence fusion for multi-domain SD-WAN (simulation code and results)",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "description": "<p>Simulation code, raw results of every replicate, and scripts that reproduce all tables and figures of the article on BF-RADAR, a system in which SD-WAN controllers in different domains share a federated attack detector, certify its false-positive rate and fuse sequential evidence on a permissioned ledger. The public datasets CICIDS2017 and UNSW-NB15 are downloaded by a script and are not redistributed.</p>",
+  "creators": [
+    {"name": "Al-Rousan, Thamer", "affiliation": "Isra University, Amman, Jordan"},
+    {"name": "Almourish, Mohammed Hashem", "affiliation": "Isra University, Amman, Jordan"},
+    {"name": "Alhejoj, Ali N.", "affiliation": "Isra University, Amman, Jordan"},
+    {"name": "Darwish, Ibrahim M.", "affiliation": "Isra University, Amman, Jordan"},
+    {"name": "Mamdouh, Loay", "affiliation": "Hurghada University, Hurghada, Egypt"}
+  ],
+  "keywords": ["SD-WAN", "federated learning", "blockchain", "DDoS mitigation", "change detection", "Byzantine fault tolerance"]
+}
