@@ -1,0 +1,39 @@
+{
+ "minutes": 54.37490712006887,
+ "sign_ms": 0.025464324999120436,
+ "verify_ms": 0.08535901999948692,
+ "replicates": 30,
+ "data": {
+  "CICIDS2017": {
+   "records": 44043,
+   "features": 69,
+   "params": 19329,
+   "classes": {
+    "BENIGN": 21687,
+    "Bot": 1437,
+    "BruteForce": 1987,
+    "DoS": 16429,
+    "Infiltration": 36,
+    "PortScan": 324,
+    "WebAttack": 2143
+   }
+  },
+  "UNSW-NB15": {
+   "records": 162745,
+   "features": 72,
+   "params": 19713,
+   "classes": {
+    "Analysis": 2032,
+    "BENIGN": 85722,
+    "Backdoor": 1880,
+    "DoS": 5500,
+    "Exploits": 27434,
+    "Fuzzers": 20960,
+    "Generic": 7599,
+    "Reconnaissance": 9991,
+    "Shellcode": 1456,
+    "Worms": 171
+   }
+  }
+ }
+}
